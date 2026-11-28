@@ -1,7 +1,4 @@
 # Dotfiles
-Archivos de configuración para fastfetch 
-
----
 
 Aqui estan mis archivos de configuración para fastfetch, solo pegalos en tu carpeta de configuración /.config/fastfetch
 Si vas a utilizarlo en tu PC deberia estar listo para usar, perooo si encuentras algun error yo te podria ayudar a solucionarlo. 
